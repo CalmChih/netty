@@ -1,0 +1,99 @@
+{
+  "updateTimestamp": "2026-01-11T22:04:36+08:00",
+  "updateType": "incremental",
+  "updateNumber": 5,
+  "newModules": [
+    {
+      "name": "codec-base",
+      "path": "codec-base",
+      "description": "编解码基础抽象：ByteToMessageDecoder、MessageToByteEncoder、帧分割器、Headers",
+      "language": "Java",
+      "primaryPackage": "io.netty.handler.codec",
+      "documentationFile": "codec-base/CLAUDE.md"
+    },
+    {
+      "name": "transport-native-unix-common",
+      "path": "transport-native-unix-common",
+      "description": "Unix 原生传输通用代码：Unix 域套接字、文件描述符、JNI 基础设施",
+      "language": "Java + C",
+      "primaryPackage": "io.netty.channel.unix",
+      "documentationFile": "transport-native-unix-common/CLAUDE.md"
+    },
+    {
+      "name": "codec-haproxy",
+      "path": "codec-haproxy",
+      "description": "HAProxy 代理协议（Proxy Protocol）编解码器",
+      "language": "Java",
+      "primaryPackage": "io.netty.handler.codec.haproxy",
+      "documentationFile": "codec-haproxy/CLAUDE.md"
+    },
+    {
+      "name": "codec-memcache",
+      "path": "codec-memcache",
+      "description": "Memcache 协议编解码（Memcached 二进制协议）",
+      "language": "Java",
+      "primaryPackage": "io.netty.handler.codec.memcache",
+      "documentationFile": "codec-memcache/CLAUDE.md"
+    },
+    {
+      "name": "codec-xml",
+      "path": "codec-xml",
+      "description": "XML 流式编解码器（基于 Aalto XML 解析器）",
+      "language": "Java",
+      "primaryPackage": "io.netty.handler.codec.xml",
+      "documentationFile": "codec-xml/CLAUDE.md"
+    },
+    {
+      "name": "codec-stomp",
+      "path": "codec-stomp",
+      "description": "STOMP 协议编解码器（消息队列协议）",
+      "language": "Java",
+      "primaryPackage": "io.netty.handler.codec.stomp",
+      "documentationFile": "codec-stomp/CLAUDE.md"
+    },
+    {
+      "name": "codec-protobuf",
+      "path": "codec-protobuf",
+      "description": "Google Protocol Buffers 编解码器",
+      "language": "Java",
+      "primaryPackage": "io.netty.handler.codec.protobuf",
+      "documentationFile": "codec-protobuf/CLAUDE.md"
+    },
+    {
+      "name": "codec-marshalling",
+      "path": "codec-marshalling",
+      "description": "JBoss Marshalling 编解码器（Java 对象序列化）",
+      "language": "Java",
+      "primaryPackage": "io.netty.handler.codec.marshalling",
+      "documentationFile": "codec-marshalling/CLAUDE.md"
+    }
+  ],
+  "previousCoverage": {
+    "scannedModules": 16,
+    "coveragePercent": 33.33,
+    "scannedFiles": 220
+  },
+  "currentCoverage": {
+    "scannedModules": 24,
+    "coveragePercent": 50.0,
+    "scannedFiles": 380
+  },
+  "nextSteps": [
+    "扫描 transport-native-kqueue 模块：了解 macOS/BSD 原生传输实现",
+    "扫描 transport-native-io_uring 模块：了解 Linux io_uring 新一代传输实现",
+    "扫描 codec-http3 模块：了解 HTTP/3 (QUIC) 协议实现",
+    "补充 codec-http 模块的 WebSocket 实现详细文档",
+    "补充 handler 模块的 SSL 处理器详细文档",
+    "补充 transport 模块的 OIO 和 Embedded 传输实现",
+    "扫描剩余 codec-* 模块（codec-smtp 等）"
+  ],
+  "summary": {
+    "status": "部分完成（第五次增量更新）",
+    "message": "新增 8 个模块文档：codec-base、transport-native-unix-common、codec-haproxy、codec-memcache、codec-xml、codec-stomp、codec-protobuf、codec-marshalling。模块覆盖率从 33.33% 提升到 50.0%。",
+    "recommendations": [
+      "优先阅读 codec-base 模块文档，了解 Netty 编解码器基础抽象",
+      "阅读 transport-native-unix-common 模块了解 Unix 域套接字实现",
+      "根据项目需求，按需阅读特定协议编解码器文档"
+    ]
+  }
+}
